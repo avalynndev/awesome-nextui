@@ -21,6 +21,7 @@ A curated list of awesome things related to <a href='https://nextui.org/' target
 </p>
 
 ### Libs and Components
+- [heroui-editor](https://github.com/tszones/heroui-editor) - A rich text editor for React built with Lexical and HeroUI (formerly NextUI) components, with tables, comments and suggested changes.
 - [nextui-design-pro](https://github.com/wangly19/nextui-design-pro) - The best practices for React NextUI + Formik + zustand 🚀
 
 ### Plugins
